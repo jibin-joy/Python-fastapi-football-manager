@@ -54,8 +54,8 @@
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/your-username/your-repo.git](https://github.com/jibin-joy/Python-fastapi-football-manager
-cd your-repo
+git clone https://github.com/jibin-joy/Python-fastapi-football-manager
+cd Python-fastapi-football-manager
 ```
 
 ---
